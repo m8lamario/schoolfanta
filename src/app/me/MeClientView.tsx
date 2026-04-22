@@ -476,7 +476,7 @@ export default function MeClientView({ session: _session }: { session: Session }
               )}
             </div>
             {completionPercent === 100 ? (
-              <Button href="/play" className={styles.ctaButton}>
+              <Button href="/dashboard" className={styles.ctaButton}>
                 Inizia subito
               </Button>
             ) : (

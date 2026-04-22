@@ -158,7 +158,8 @@ export default function StartClient() {
     setError(null);
     setIsSubmitting(true);
     try {
-      await signIn("google", { callbackUrl: nextPath });
+      const callbackUrl = nextPath !== "/" ? nextPath : "/dashboard";
+      await signIn("google", { callbackUrl });
     } catch (err) {
       setError(err instanceof Error ? err.message : "Errore imprevisto");
       setIsSubmitting(false);
